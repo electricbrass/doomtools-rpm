@@ -1,11 +1,11 @@
 name:    doomtools
-Version: 2026.11.22
+Version: 2026.12.16
 Release: 1%{?dist}
 Summary: Doom modding utility suite
 License: MIT
 URL:     https://mtrop.github.io/DoomTools/
 
-Source0: https://github.com/MTrop/DoomTools/releases/download/2026.11.22-RELEASE/doomtools-bash-2026.11.22.174842963.tar.gz
+Source0: https://github.com/MTrop/DoomTools/releases/download/2026.12.16-RELEASE/doomtools-bash-2026.12.16.041828510.tar.gz
 Source1: doomtools-rpm-sources.tar.gz
 
 BuildRequires: javapackages-filesystem
@@ -73,6 +73,9 @@ install -m644 completion/bash/* %{buildroot}/%{bash_completions_dir}/
 %doc docs/*.md docs/*.txt docs/changelogs
 
 %changelog
+* Tue Dec 15 2026 Mia McMahill <electricbrass@proton.me> - 2026.12.16-1
+- Update to upstream release 2026.12.16
+
 * Sun Nov 22 2026 Mia McMahill <electricbrass@proton.me> - 2026.11.22-1
 - Update to upstream release 2026.11.22
 
